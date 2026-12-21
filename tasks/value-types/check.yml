@@ -1,0 +1,5 @@
+name: Convert option values with `type`
+module: src/argleaf/parser.py
+base: b74f08f
+steps:
+  - run: python check.py value-types

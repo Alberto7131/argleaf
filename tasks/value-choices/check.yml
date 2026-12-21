@@ -1,0 +1,5 @@
+name: Restrict an option to a set of choices
+module: src/argleaf/parser.py
+base: b74f08f
+steps:
+  - run: python check.py value-choices

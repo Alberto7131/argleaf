@@ -1,0 +1,5 @@
+name: Accept unique prefixes of long option names
+module: src/argleaf/parser.py
+base: b74f08f
+steps:
+  - run: python check.py prefix-match
